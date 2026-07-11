@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*.log
+logs/
+
+# Runtime state and machine-specific paths
+favorite_files.json
+widget_config.dat
+data/*.dat
+data/*_pos.json
+data/webview/
+
+# IDE and temporary files
+.trae/
+.vscode/
+.idea/
+*.bak
+*.tmp
+
+# Generated binaries and review captures
+*.exe
+*_extracted/
+ui_*screenshot*.png
+original_widget_region.png
